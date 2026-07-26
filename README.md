@@ -32,7 +32,7 @@ The deployment follows AWS best practices by integrating IAM Roles, Security Gro
 
 <p align="center">
 
-![Architecture](architecture/Architecture-Diagram.png)
+![Architecture](architecture/architecture-diagram.png)
 
 </p>
 
