@@ -32,8 +32,7 @@ The deployment follows AWS best practices by integrating IAM Roles, Security Gro
 
 <p align="center">
 
-![Architecture](architecture-diagram/Architecture-Diagram.png)
-
+![Architecture Diagram](architecture%20diagram/Architecture%20Diagram.png)
 </p>
 
 ---
@@ -128,7 +127,6 @@ Docker-project-AWS/
 │      IAM role-docker.png
 │      SSM-session-Docker commands.png
 │
-└── Dockerfile
 ```
 
 ---
